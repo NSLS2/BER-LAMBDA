@@ -1,0 +1,30 @@
+[project]
+authors = [{name = "Shekar V", email = "vshekar1@bnl.gov"}]
+dependencies = []
+name = "lambda-proj"
+requires-python = ">= 3.11"
+version = "0.1.0"
+
+[build-system]
+build-backend = "hatchling.build"
+requires = ["hatchling"]
+
+[tool.pixi.workspace]
+channels = ["conda-forge"]
+platforms = ["osx-arm64"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/lambda_proj"]
+
+[tool.pixi.pypi-dependencies]
+lambda_proj = { path = ".", editable = true }
+
+[tool.pixi.tasks]
+
+[tool.pixi.dependencies]
+pandas = ">=2.3.3,<3"
+ipython = ">=9.7.0,<10"
+openpyxl = ">=3.1.5,<4"
+fabio = ">=2025.10.0,<2026"
+zstandard = ">=0.25.0,<0.26"
+gemmi = ">=0.7.3,<0.8"
