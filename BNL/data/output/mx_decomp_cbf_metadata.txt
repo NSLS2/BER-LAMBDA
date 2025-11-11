@@ -1,0 +1,11 @@
+# Detector: Dectris EIGER1 Si 9M, S/N E-18-0104
+# Pixel_size 150e-6 m x 150e-6 m
+# Silicon sensor, thickness 450e-6 m
+# Exposure_time 0.029994 s
+# Exposure_period 0.030000 s
+# Count_cutoff 44990 counts
+# Wavelength 1.653123 A
+# Detector_distance 0.100003 m
+# Beam_xy (785.50, 783.40) pixels
+# Start_angle 421.000000 deg.
+# Angle_increment 0.400000 deg.
